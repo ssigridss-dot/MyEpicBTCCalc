@@ -54,7 +54,7 @@ namespace MyEpicBTCCalc
                 else if (currencySelector.SelectedItem.ToString() == "EUR")
                 {
                     BitcoinRates newRate = BitcoinRates();
-                    float result = (float)(float.Parse(bitcoinAmountInput.Text) * newRate.Data.BTCUSD.VALUE);
+                    float result = (float)(float.Parse(bitcoinAmountInput.Text) * newRate.Data.BTCEUR.VALUE);
                     BTCResultLable.Text = result.ToString();
                 }
             }
